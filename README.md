@@ -1,5 +1,7 @@
 # Supermicro X10 Fancontrol
 
+<img src="docs/images/icon.svg" alt="" width="96">
+
 ## Summary
 
 This script is used to dynamically control the fan duty cycle (speed) on a Supermicro X10 server by calculating the current percentage of the maximum operating temperature of a CPU and setting the duty cycle of the fans to the equivalent percentage of their maximum speed. 
